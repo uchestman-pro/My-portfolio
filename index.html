@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ozongwu Uchenna Millennium — graphic designer, video editor and aspiring AI and Machine Learning practitioner.">
+  <meta name="theme-color" content="#101827">
+  <title>Ozongwu Uchenna Millennium | Digital Creative & AI/ML Learner</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111c2e;
+      --surface-2: #16243a;
+      --text: #f3f6fb;
+      --muted: #a9b6c8;
+      --accent: #5eead4;
+      --accent-2: #7dd3fc;
+      --line: rgba(190, 210, 235, .15);
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10; backdrop-filter: blur(16px);
+      background: rgba(11,18,32,.88); border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 72px; display:flex; align-items:center; justify-content:space-between; gap:24px; }
+    .brand { font-weight: 800; letter-spacing: .04em; text-decoration:none; font-size:.94rem; }
+    .brand span { color: var(--accent); }
+    .navlinks { display:flex; gap:24px; align-items:center; }
+    .navlinks a { color:var(--muted); text-decoration:none; font-size:.9rem; }
+    .navlinks a:hover { color:var(--accent); }
+    .menu { display:none; background:none; border:1px solid var(--line); color:var(--text); border-radius:10px; padding:8px 12px; }
+    .hero { padding: 104px 0 88px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.76rem; font-weight:800; }
+    h1 { font-size: clamp(2.5rem, 7vw, 5.3rem); line-height:1.04; letter-spacing:-.055em; max-width:900px; margin:18px 0; }
+    h1 .highlight { color:var(--accent); }
+    .intro { max-width:720px; color:var(--muted); font-size:1.12rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:999px; font-weight:750; text-decoration:none; border:1px solid var(--line); }
+    .btn.primary { background:var(--accent); color:#06201e; border-color:var(--accent); }
+    .btn.secondary:hover { border-color:var(--accent); color:var(--accent); }
+    .quickfacts { display:flex; flex-wrap:wrap; gap:12px 26px; margin-top:38px; color:var(--muted); font-size:.92rem; }
+    .quickfacts span::before { content:"•"; color:var(--accent); margin-right:9px; }
+    section { padding:76px 0; border-top:1px solid var(--line); }
+    .section-kicker { color:var(--accent); font-size:.75rem; font-weight:800; letter-spacing:.15em; text-transform:uppercase; }
+    h2 { font-size:clamp(1.9rem, 4vw, 3rem); line-height:1.12; letter-spacing:-.04em; margin:10px 0 22px; }
+    .section-lead { color:var(--muted); max-width:720px; margin:0 0 28px; }
+    .about-grid, .two-col { display:grid; grid-template-columns:1.2fr .8fr; gap:28px; align-items:start; }
+    .panel { background:var(--surface); border:1px solid var(--line); border-radius:22px; padding:26px; }
+    .panel h3 { margin:0 0 10px; font-size:1.12rem; }
+    .panel p { color:var(--muted); margin:0; }
+    .taglist { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .tag { padding:7px 12px; border:1px solid var(--line); border-radius:999px; color:#dce8f6; font-size:.85rem; background:rgba(255,255,255,.025); }
+    .cards { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+    .card { background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:24px; min-height:190px; }
+    .card .number { color:var(--accent); font-size:.8rem; font-weight:800; letter-spacing:.1em; }
+    .card h3 { margin:12px 0 8px; font-size:1.12rem; }
+    .card p { color:var(--muted); margin:0; font-size:.95rem; }
+    .status { display:inline-block; margin-top:16px; color:var(--accent-2); font-size:.82rem; font-weight:700; }
+    .timeline { border-left:1px solid var(--line); padding-left:24px; margin-left:8px; }
+    .timeline-item { position:relative; padding:0 0 28px; }
+    .timeline-item::before { content:""; position:absolute; left:-30px; top:8px; width:11px; height:11px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 5px rgba(94,234,212,.12); }
+    .timeline-item h3 { margin:0 0 3px; font-size:1.08rem; }
+    .meta { color:var(--accent-2); font-size:.87rem; font-weight:700; }
+    .timeline-item p { color:var(--muted); margin:8px 0 0; }
+    .contact-box { background:linear-gradient(135deg, #14263b, #102b35); border:1px solid var(--line); border-radius:26px; padding:clamp(25px,5vw,48px); }
+    .contact-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+    .contact-links a { text-decoration:none; color:var(--accent); border-bottom:1px solid rgba(94,234,212,.35); overflow-wrap:anywhere; }
+    footer { padding:26px 0 36px; color:var(--muted); font-size:.85rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+    @media (max-width: 780px) {
+      .menu { display:block; }
+      .navlinks { display:none; position:absolute; top:71px; left:0; right:0; padding:18px 22px 22px; background:#0b1220; border-bottom:1px solid var(--line); flex-direction:column; align-items:flex-start; }
+      .navlinks.open { display:flex; }
+      .about-grid, .two-col { grid-template-columns:1fr; }
+      .cards { grid-template-columns:1fr; }
+      .hero { padding:76px 0 65px; }
+      section { padding:60px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home">OUM<span>.</span></a>
+        <button class="menu" id="menuButton" aria-expanded="false" aria-controls="navLinks">Menu</button>
+        <div class="navlinks" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#work">Experience</a>
+          <a href="#learning">AI/ML Journey</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" style="border-top:0">
+      <div class="wrap">
+        <div class="eyebrow">Digital creativity · Emerging technology</div>
+        <h1>Hi, I'm Ozongwu.<br><span class="highlight">I create. I edit. I learn.</span></h1>
+        <p class="intro">
+          I'm a graphic designer and video editor with experience creating digital content
+          for businesses and brands. I'm currently expanding my skills through AI and Machine
+          Learning training at Tech4Youth.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn secondary" href="https://github.com/uchestman-pro" target="_blank" rel="noopener noreferrer">Explore my GitHub ↗</a>
+        </div>
+        <div class="quickfacts">
+          <span>Based in Nigeria</span>
+          <span>B.Sc. Nutrition and Dietetics, UNN</span>
+          <span>AI/ML learner at Tech4Youth</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-kicker">01 / About</div>
+        <h2>A creative background.<br>A growing technology focus.</h2>
+        <div class="about-grid">
+          <div>
+            <p class="section-lead">
+              I bring together creativity, visual communication and a commitment to learning.
+              My experience in graphic design and video editing has given me opportunities to
+              work on visual content for different businesses. I am now building a foundation
+              in Artificial Intelligence and Machine Learning and exploring how technology can
+              be used to solve practical problems.
+            </p>
+            <p class="section-lead">
+              I hold a Bachelor's degree in Nutrition and Dietetics from the University of
+              Nigeria, Nsukka, which I completed in 2024. My current goal is to keep developing
+              my technical skills and grow into opportunities within the technology industry.
+            </p>
+          </div>
+          <aside class="panel">
+            <h3>At a glance</h3>
+            <p><strong>Education</strong><br>Bachelor's Degree, Nutrition and Dietetics</p>
+            <p style="margin-top:16px"><strong>Institution</strong><br>University of Nigeria, Nsukka</p>
+            <p style="margin-top:16px"><strong>Current training</strong><br>AI &amp; Machine Learning — Tech4Youth</p>
+            <p style="margin-top:16px"><strong>Location</strong><br>Nigeria</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-kicker">02 / Skills</div>
+        <h2>What I bring to the table</h2>
+        <p class="section-lead">A combination of creative production experience and developing technical knowledge.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="number">01 — CREATIVE</div>
+            <h3>Graphic Design</h3>
+            <p>Creating visual materials for businesses and brands, including design work that supports branding, promotion and communication.</p>
+          </article>
+          <article class="card">
+            <div class="number">02 — CREATIVE</div>
+            <h3>Video Editing</h3>
+            <p>Editing video content and using visual storytelling to support digital communication and engaging content.</p>
+          </article>
+          <article class="card">
+            <div class="number">03 — DIGITAL</div>
+            <h3>Content Creation</h3>
+            <p>Developing digital content with an emphasis on clear communication, creativity and presentation.</p>
+          </article>
+          <article class="card">
+            <div class="number">04 — LEARNING</div>
+            <h3>Artificial Intelligence</h3>
+            <p>Building foundational knowledge of AI concepts and exploring practical applications through structured training.</p>
+            <span class="status">Currently learning</span>
+          </article>
+          <article class="card">
+            <div class="number">05 — LEARNING</div>
+            <h3>Machine Learning</h3>
+            <p>Developing an understanding of machine learning and how data-driven methods can help address real-world problems.</p>
+            <span class="status">Currently learning</span>
+          </article>
+          <article class="card">
+            <div class="number">06 — PROFESSIONAL</div>
+            <h3>Ways of Working</h3>
+            <p>Creativity, adaptability, attention to detail, independent learning and a willingness to take on new challenges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-kicker">03 / Experience</div>
+        <h2>Creative work and experience</h2>
+        <p class="section-lead">
+          My professional experience is in freelance and project-based graphic design and video editing.
+          I have created designs for multiple businesses and edited video content. Individual samples
+          can be added here as I organise my portfolio.
+        </p>
+        <div class="two-col">
+          <article class="panel">
+            <h3>Freelance Graphic Designer</h3>
+            <p>Designed visual materials for businesses and brands, supporting branding, marketing and promotional communication.</p>
+          </article>
+          <article class="panel">
+            <h3>Video Editor</h3>
+            <p>Edited videos for digital content and creative communication, applying visual storytelling and editing techniques.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="learning">
+      <div class="wrap">
+        <div class="section-kicker">04 / Learning journey</div>
+        <h2>Building my foundation in AI &amp; Machine Learning</h2>
+        <p class="section-lead">
+          I'm currently undertaking a three-month AI and Machine Learning training programme at Tech4Youth.
+          My focus is on learning the fundamentals and developing practical skills step by step.
+        </p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="meta">CURRENT · 3-MONTH PROGRAMME</div>
+            <h3>AI &amp; Machine Learning Training — Tech4Youth</h3>
+            <p>Developing foundational knowledge of Artificial Intelligence and Machine Learning through structured learning.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="meta">NEXT MILESTONE</div>
+            <h3>Practical projects and technical portfolio</h3>
+            <p>AI/ML projects are not yet available to showcase. This section can be updated with coursework, notebooks, datasets and completed projects as they are developed.</p>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>My approach</h3>
+          <p>Learn the concepts, practise consistently, document the process and build projects that demonstrate what I can do.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-box">
+          <div class="section-kicker">05 / Contact</div>
+          <h2>Let's connect.</h2>
+          <p class="section-lead">
+            For creative projects, collaboration, networking or opportunities in technology,
+            feel free to reach out.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:Ozongwumillennium@gmail.com">Email me</a>
+            <a href="tel:+2349048226649">Call: 09048226649</a>
+            <a href="https://www.linkedin.com/in/ozongwu-millennium-38ab7b2b7/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/uchestman-pro" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> Ozongwu Uchenna Millennium</span>
+      <span>Designed to grow with my learning journey.</span>
+    </div>
+  </footer>
+  <script>
+    const menuButton = document.getElementById('menuButton');
+    const navLinks = document.getElementById('navLinks');
+    menuButton.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
